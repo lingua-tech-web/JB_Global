@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Friends Investors | Bâtir les entreprises de demain</title>
+    <meta name="description" content="Ensemble, nous investissons aujourd'hui pour bâtir les entreprises de demain. Rejoignez notre communauté privée d'investisseurs internationaux.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+       (function(){
+          emailjs.init({
+            publicKey: "Niw3rSB4eDJZ8Va6a",
+          });
+       })();
+    </script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="ph-fill ph-globe-hemisphere-west"></i>
+                <span>JB GLOBAL</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#vision">Vision</a></li>
+                <li><a href="#domains">Domaines</a></li>
+                <li><a href="#how-it-works">Comment ça marche</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <a href="#join" class="btn btn-primary nav-btn">Nous rejoindre</a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <button class="close-menu-btn" id="closeMenuBtn" aria-label="Fermer">
+                <i class="ph ph-x"></i>
+            </button>
+            <ul class="mobile-nav-links">
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#vision">Vision</a></li>
+                <li><a href="#domains">Domaines</a></li>
+                <li><a href="#how-it-works">Comment ça marche</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#join" class="btn btn-primary">Nous rejoindre</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content fade-in-up">
+            <span class="hero-subtitle-top">JB BLOBAL INVESTORS</span>
+            <h1 class="hero-title">Réunissons nos forces pour investir et réussir <span>ensemble.</span></h1>
+            <p class="hero-subtitle">
+                Notre plateforme rassemble des amis et partenaires vivant partout dans le monde afin de créer des opportunités d'affaires, financer des projets et développer des entreprises durables.
+            </p>
+            <p class="hero-slogan">« Ensemble, nous investissons aujourd'hui pour bâtir les entreprises de demain. »</p>
+            <div class="hero-buttons">
+                <a href="#join" class="btn btn-primary btn-lg">Rejoindre la communauté</a>
+                <a href="#about" class="btn btn-outline btn-lg">Découvrir notre vision</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. À propos -->
+    <section class="section about-section" id="about">
+        <div class="container about-container">
+            <div class="about-image-wrapper reveal-left">
+                <div class="image-accent"></div>
+                <img src="images/Reunion.jpg" alt="Réunion d'investisseurs" class="about-img">
+                <div class="experience-badge">
+                    <span class="number">10+</span>
+                    <span class="text">Pays<br>Représentés</span>
+                </div>
+            </div>
+            <div class="about-text reveal-right">
+                <h2 class="section-title">Qui sommes-nous ?</h2>
+                <div class="title-underline"></div>
+                <p class="lead-text">
+                    Nous sommes une communauté d'amis et d'investisseurs qui croyons au pouvoir de la solidarité financière.
+                </p>
+                <p>
+                    Notre objectif est de mettre en relation des personnes partageant les mêmes valeurs afin de créer ensemble des projets rentables, investir intelligemment et développer des entreprises prospères. En unissant nos ressources et nos compétences, nous démultiplions nos capacités d'action sur la scène internationale.
+                </p>
+                <a href="#vision" class="link-arrow">En savoir plus <i class="ph ph-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Notre vision -->
+    <section class="section bg-light vision-section" id="vision">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title text-center">Notre Vision</h2>
+                <div class="title-underline center"></div>
+                <p class="section-subtitle text-center">Quatre piliers fondamentaux guident nos actions au quotidien.</p>
+            </div>
+            
+            <div class="vision-grid">
+                <div class="card vision-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="icon-wrapper">
+                        <i class="ph-fill ph-handshake"></i>
+                    </div>
+                    <h3>Réunir les amis du monde entier</h3>
+                    <p>Créer un lien fort et de confiance au-delà des frontières pour bâtir un réseau solidaire et ambitieux.</p>
+                </div>
+                <div class="card vision-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="icon-wrapper">
+                        <i class="ph-fill ph-coins"></i>
+                    </div>
+                    <h3>Investir ensemble</h3>
+                    <p>Mutualiser nos capacités financières pour accéder à des opportunités d'investissement de plus grande envergure.</p>
+                </div>
+                <div class="card vision-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="icon-wrapper">
+                        <i class="ph-fill ph-rocket-launch"></i>
+                    </div>
+                    <h3>Lancer des entreprises innovantes</h3>
+                    <p>Soutenir la création et le développement de startups et de projets à fort potentiel de croissance.</p>
+                </div>
+                <div class="card vision-card reveal-up" style="transition-delay: 0.4s;">
+                    <div class="icon-wrapper">
+                        <i class="ph-fill ph-globe-hemisphere-east"></i>
+                    </div>
+                    <h3>Créer un réseau international d'investisseurs</h3>
+                    <p>Développer une synergie mondiale où les compétences de chacun profitent à la réussite de tous.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Pourquoi nous rejoindre ? -->
+    <section class="section join-us-section" id="why-us">
+        <div class="container">
+            <div class="join-us-content">
+                <div class="join-us-text reveal-left">
+                    <h2 class="section-title">Pourquoi nous rejoindre ?</h2>
+                    <div class="title-underline"></div>
+                    <p class="lead-text">Rejoindre Global Friends Investors, c'est accéder à un écosystème exclusif conçu pour propulser vos ambitions.</p>
+                    
+                    <ul class="benefits-list">
+                        <li><i class="ph-fill ph-check-circle"></i> <span>Opportunités d'investissement exclusives</span></li>
+                        <li><i class="ph-fill ph-check-circle"></i> <span>Réseau international de professionnels</span></li>
+                        <li><i class="ph-fill ph-check-circle"></i> <span>Partage d'expériences et de savoir-faire</span></li>
+                        <li><i class="ph-fill ph-check-circle"></i> <span>Accompagnement stratégique des projets</span></li>
+                        <li><i class="ph-fill ph-check-circle"></i> <span>Collaboration active entre entrepreneurs</span></li>
+                        <li><i class="ph-fill ph-check-circle"></i> <span>Participation au développement économique global</span></li>
+                    </ul>
+                </div>
+                <div class="join-us-image reveal-right">
+                    <img src="images/Analyse (1).jpg" alt="Collaboration d'équipe" class="rounded-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Nos domaines d'investissement -->
+    <section class="section bg-dark domains-section" id="domains">
+        <div class="container">
+            <div class="section-header reveal-up text-white">
+                <h2 class="section-title text-center text-white">Nos domaines d'investissement</h2>
+                <div class="title-underline center"></div>
+                <p class="section-subtitle text-center">Nous ciblons des secteurs stratégiques à fort potentiel et impact positif.</p>
+            </div>
+            
+            <div class="domains-grid">
+                <div class="domain-card reveal-up" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'); transition-delay: 0.1s;">
+                    <div class="domain-overlay"></div>
+                    <div class="domain-content">
+                        <i class="ph ph-buildings"></i>
+                        <h3>Immobilier</h3>
+                    </div>
+                </div>
+                
+                <div class="domain-card reveal-up" style="background-image: url('images/agriculture.jpg'); transition-delay: 0.2s;">
+                    <div class="domain-overlay"></div>
+                    <div class="domain-content">
+                        <i class="ph ph-plant"></i>
+                        <h3>Agriculture</h3>
+                    </div>
+                </div>
+
+                <div class="domain-card reveal-up" style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'); transition-delay: 0.3s;">
+                    <div class="domain-overlay"></div>
+                    <div class="domain-content">
+                        <i class="ph ph-laptop"></i>
+                        <h3>Technologies</h3>
+                    </div>
+                </div>
+
+                <div class="domain-card reveal-up" style="background-image: url('images/industriel.jpg'); transition-delay: 0.4s;">
+                    <div class="domain-overlay"></div>
+                    <div class="domain-content">
+                        <i class="ph ph-factory"></i>
+                        <h3>Industrie</h3>
+                    </div>
+                </div>
+
+                <div class="domain-card reveal-up" style="background-image: url('images/commerce.jpg'); transition-delay: 0.1s;">
+                    <div class="domain-overlay"></div>
+                    <div class="domain-content">
+                        <i class="ph ph-truck"></i>
+                        <h3>Commerce</h3>
+                    </div>
+                </div>
+
+                <div class="domain-card reveal-up" style="background-image: url('images/Education.jpg'); transition-delay: 0.2s;">
+                    <div class="domain-overlay"></div>
+                    <div class="domain-content">
+                        <i class="ph ph-graduation-cap"></i>
+                        <h3>Éducation</h3>
+                    </div>
+                </div>
+
+                <div class="domain-card reveal-up" style="background-image: url('images/Enerrgie%20Renouvelable.jpg'); transition-delay: 0.3s;">
+                    <div class="domain-overlay"></div>
+                    <div class="domain-content">
+                        <i class="ph ph-solar-panel"></i>
+                        <h3>Énergies renouvelables</h3>
+                    </div>
+                </div>
+
+                <div class="domain-card reveal-up" style="background-image: url('images/sante.jpg'); transition-delay: 0.4s;">
+                    <div class="domain-overlay" style="background: linear-gradient(to top, rgba(10,35,66,0.4) 0%, rgba(10,35,66,0.0) 100%);"></div>
+                    <div class="domain-content">
+                        <i class="ph ph-heartbeat"></i>
+                        <h3>Santé</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Comment ça fonctionne ? -->
+    <section class="section how-it-works-section" id="how-it-works">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title text-center">Comment ça fonctionne ?</h2>
+                <div class="title-underline center"></div>
+                <p class="section-subtitle text-center">Un processus simple et transparent pour intégrer notre communauté.</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item reveal-up" style="transition-delay: 0.1s;">
+                    <div class="timeline-icon">1</div>
+                    <div class="timeline-content">
+                        <h3>Inscription</h3>
+                        <p>Remplissez le formulaire de candidature avec vos informations et vos objectifs d'investissement.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up" style="transition-delay: 0.2s;">
+                    <div class="timeline-icon">2</div>
+                    <div class="timeline-content">
+                        <h3>Validation du profil</h3>
+                        <p>Notre comité étudie votre profil pour s'assurer que vous partagez nos valeurs et notre vision.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up" style="transition-delay: 0.3s;">
+                    <div class="timeline-icon">3</div>
+                    <div class="timeline-content">
+                        <h3>Rencontre avec la communauté</h3>
+                        <p>Participez à nos événements en ligne ou en présentiel pour rencontrer les autres membres.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up" style="transition-delay: 0.4s;">
+                    <div class="timeline-icon">4</div>
+                    <div class="timeline-content">
+                        <h3>Participation aux projets d'investissement</h3>
+                        <p>Analysez les opportunités présentées et co-investissez avec la communauté dans les projets de votre choix.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Témoignages -->
+    <section class="section bg-light testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title text-center">Ce que disent nos membres</h2>
+                <div class="title-underline center"></div>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                    <p class="testimonial-text">"Grâce à cette communauté, j'ai rencontré des partenaires sérieux pour lancer mon entreprise dans le secteur de l'agritech."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-image: url('images/JB1.jpg')"></div>
+                        <div class="author-info">
+                            <h4>Jobi D.</h4>
+                            <span>Entrepreneur, Canada</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                    <p class="testimonial-text">"Enfin une plateforme qui rassemble les investisseurs du monde entier avec une vision commune et des projets concrets."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-image: url('images/JB2.jpg')"></div>
+                        <div class="author-info">
+                            <h4>Jobi M.</h4>
+                            <span>Investisseuse, France</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                    <p class="testimonial-text">"Nous avons réussi à financer notre premier projet immobilier commun en un temps record grâce à la réactivité du réseau."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background-image: url('images/JB3.jpg')"></div>
+                        <div class="author-info">
+                            <h4>Jobi O.</h4>
+                            <span>Directeur financier, UK</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Formulaire d'inscription -->
+    <section class="section join-section" id="join">
+        <div class="container">
+            <div class="join-container reveal-up">
+                <div class="join-info">
+                    <h2>Prêt à bâtir l'avenir avec nous ?</h2>
+                    <p>Rejoignez Global Friends Investors aujourd'hui et prenez part à des opportunités exceptionnelles.</p>
+                    <div class="contact-methods">
+                        <div class="method">
+                            <i class="ph-fill ph-envelope-simple"></i>
+                            <span>contact@globalfriendsinvestors.com</span>
+                        </div>
+                        <div class="method">
+                            <i class="ph-fill ph-lock-key"></i>
+                            <span>Processus de sélection confidentiel</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="join-form-wrapper">
+                    <!-- Formulaire relié via EmailJS -->
+                    <form id="joinForm" class="join-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Nom complet</label>
+                                <input type="text" id="fullName" name="fullName" required placeholder="Ex: Danny Makongo">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Adresse e-mail</label>
+                                <input type="email" id="email" name="email" required placeholder="Ex: Danny.makongo@email.com">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="country">Pays de résidence</label>
+                                <input type="text" id="country" name="country" required placeholder="Ex: DRC">
+                            </div>
+                            <div class="form-group">
+                                <label for="city">Ville</label>
+                                <input type="text" id="city" name="city" required placeholder="Ex: Kinshasa">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="profession">Profession</label>
+                                <input type="text" id="profession" name="profession" required placeholder="Ex: Chef d'entreprise">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Téléphone</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="Ex: +243 808 04 91 65">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="investmentDomain">Domaine d'investissement souhaité</label>
+                                <select id="investmentDomain" name="investmentDomain" required>
+                                    <option value="" disabled selected>Sélectionnez un domaine</option>
+                                    <option value="Immobilier">Immobilier</option>
+                                    <option value="Agriculture">Agriculture</option>
+                                    <option value="Technologies">Technologies</option>
+                                    <option value="Industrie">Industrie</option>
+                                    <option value="Commerce">Commerce</option>
+                                    <option value="Éducation">Éducation</option>
+                                    <option value="Énergies renouvelables">Énergies renouvelables</option>
+                                    <option value="Santé">Santé</option>
+                                    <option value="Autre">Autre</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="amount">Montant approximatif (Optionnel)</label>
+                                <select id="amount" name="amount">
+                                    <option value="" disabled selected>Sélectionnez une fourchette</option>
+                                    <option value="< 10k">Moins de 10 000 €</option>
+                                    <option value="10k - 50k">10 000 € - 50 000 €</option>
+                                    <option value="50k - 100k">50 000 € - 100 000 €</option>
+                                    <option value="> 100k">Plus de 100 000 €</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="message">Message (Vos motivations)</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Parlez-nous de vous et de vos motivations pour nous rejoindre..."></textarea>
+                        </div>
+                        
+                        <!-- Anti-spam honeypot -->
+                        <input type="text" name="b_name" tabindex="-1" value="" style="display:none;">
+
+                        <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitBtn">
+                            <span>Rejoindre la communauté</span>
+                            <i class="ph-bold ph-arrow-right"></i>
+                        </button>
+                        
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FAQ -->
+    <section class="section bg-light faq-section" id="faq">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title text-center">Questions fréquentes</h2>
+                <div class="title-underline center"></div>
+            </div>
+            
+            <div class="faq-container reveal-up">
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Qui peut rejoindre la communauté ?</span>
+                            <i class="ph ph-caret-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Notre communauté est ouverte à toute personne majeure, professionnelle, entrepreneur ou particulier, partageant nos valeurs de solidarité, de confiance et d'ambition. Nous privilégions la qualité des profils et l'engagement à long terme.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Faut-il déjà être investisseur ?</span>
+                            <i class="ph ph-caret-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Non, ce n'est pas une obligation. Que vous soyez un investisseur expérimenté ou que vous cherchiez simplement à réaliser votre premier investissement aux côtés de partenaires fiables, vous avez votre place parmi nous. Le partage d'expérience est au cœur de notre modèle.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Comment sont sélectionnés les projets ?</span>
+                            <i class="ph ph-caret-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Les projets peuvent être soumis par nos membres ou sourcés par notre comité d'experts. Chaque projet passe par une phase d'audit rigoureuse (due diligence) évaluant la rentabilité, les risques et l'impact avant d'être présenté à la communauté pour financement.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Existe-t-il des frais d'adhésion ?</span>
+                            <i class="ph ph-caret-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>L'inscription initiale sur la plateforme pour postuler est gratuite. Une fois votre profil validé, une cotisation annuelle peut être demandée pour participer à nos événements exclusifs et accéder aux dossiers d'investissement complets. Les détails vous seront fournis lors de votre validation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Pied de page -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="#" class="logo footer-logo">
+                        <i class="ph-fill ph-globe-hemisphere-west"></i>
+                        <span>GFI</span>
+                    </a>
+                    <p class="footer-desc">Ensemble, nous investissons aujourd'hui pour bâtir les entreprises de demain.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="ph-fill ph-twitter-logo"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>À propos</h3>
+                    <ul>
+                        <li><a href="#about">Notre histoire</a></li>
+                        <li><a href="#vision">Notre vision</a></li>
+                        <li><a href="#domains">Domaines</a></li>
+                        <li><a href="#why-us">Pourquoi nous</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="#how-it-works">Comment ça marche</a></li>
+                        <li><a href="#testimonials">Témoignages</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#join">Nous rejoindre</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="contact-list">
+                        <li><i class="ph-fill ph-map-pin"></i> <span>Kinshasa, DRC / International</span></li>
+                        <li><i class="ph-fill ph-envelope-simple"></i> <span>Danny.makongo@email.com</span></li>
+                        <li><i class="ph-fill ph-phone"></i> <span>+243 808 04 91 65</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Global Friends Investors. Tous droits réservés.</p>
+                <div class="legal-links">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">CGU</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
