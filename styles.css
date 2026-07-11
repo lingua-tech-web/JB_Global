@@ -786,6 +786,13 @@ img {
 }
 
 .join-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
     background-color: var(--color-primary);
     color: var(--color-white);
     padding: 60px 40px;
@@ -834,6 +841,8 @@ img {
 .form-group {
     display: flex;
     flex-direction: column;
+    width : 100%;
+    max-width: 420px;
     gap: 8px;
 }
 
@@ -850,6 +859,7 @@ img {
 .form-group input,
 .form-group select,
 .form-group textarea {
+    width: 100%;
     padding: 14px 16px;
     border: 1px solid #E2E8F0;
     border-radius: var(--border-radius);
